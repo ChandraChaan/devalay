@@ -1,0 +1,40 @@
+name: Copy the songs and pictures
+
+# Runs once, when this place is set up.
+on:
+  workflow_dispatch:
+    inputs:
+      tags: { required: true }
+
+permissions:
+  contents: write
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      FROM: ChandraChaan/devalay
+      TO: ${{ github.repository }}
+    steps:
+      - run: |
+          for t in ${{ inputs.tags }}; do
+            echo "== $t"; rm -rf d; mkdir d
+            gh api "repos/$FROM/releases/tags/$t" > r.json
+            jq -r '.body // ""' r.json > notes.md
+            gh release view "$t" -R "$TO" > /dev/null 2>&1 ||
+              gh release create "$t" -R "$TO" --title "$(jq -r .name r.json)" --notes-file notes.md --prerelease
+            id=$(gh api "repos/$TO/releases/tags/$t" --jq .id)
+            gh api --paginate "repos/$FROM/releases/$(jq .id r.json)/assets?per_page=100" --jq '.[]|"\(.name) \(.size)"' | sort > want
+            for try in $(seq 1 40); do
+              gh api --paginate "repos/$TO/releases/$id/assets?per_page=100" --jq '.[]|select(.state=="uploaded")|"\(.name) \(.size)"' | sort > have || { sleep 300; continue; }
+              comm -23 want have | cut -d' ' -f1 > todo
+              echo "$(wc -l < todo) to go"; [ -s todo ] || break
+              xargs -P 8 -I{} sh -c '[ -s "d/{}" ] || curl -sfL --retry 5 -o "d/{}" "https://github.com/'"$FROM/releases/download/$t"'/{}"' < todo || true
+              xargs -n 40 < todo | while read -r some; do
+                (cd d && gh release upload "$t" $some -R "$TO" --clobber) || { sleep 120; break; }
+              done
+            done
+            [ -s todo ] && { echo "unfinished: $t"; exit 1; } || true
+          done

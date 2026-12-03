@@ -1,0 +1,134 @@
+name: Website and app content
+
+# Publishes https://chandrachaan.github.io/devalay every day, just after midnight in India.
+on:
+  schedule:
+    - cron: "40 18 * * *" # 00:10 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write # keeps the credits here up to date
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  SITE: https://chandrachaan.github.io/devalay
+
+jobs:
+  sky:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.SOURCE }}
+          ssh-key: ${{ secrets.SOURCE_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: backend/data/de421.bsp
+          key: de421
+      - uses: actions/cache/restore@v4
+        with:
+          path: _astro
+          key: astro-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: astro-
+      - run: pip install -q -r backend/requirements.txt
+      - name: Work out what is new
+        working-directory: backend
+        env:
+          DEVALAY_ASTRO_CACHE: ../_astro
+          DEVALAY_EXPORT_SHARD: ${{ matrix.part }}/8
+        run: python scripts/export_static.py ../_site "$SITE" > "$RUNNER_TEMP/log" 2>&1 || { tail -n 1 "$RUNNER_TEMP/log"; exit 1; }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sky-${{ matrix.part }}
+          path: _astro
+          retention-days: 1
+
+  build:
+    needs: sky
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.SOURCE }}
+          ssh-key: ${{ secrets.SOURCE_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: backend/data/de421.bsp
+          key: de421
+      - run: pip install -q -r backend/requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sky-*
+          path: _astro
+          merge-multiple: true
+      - name: Add what the owner added
+        run: python backend/scripts/owner_uploads.py merge > "$RUNNER_TEMP/log" 2>&1 || { tail -n 1 "$RUNNER_TEMP/log"; exit 1; }
+      - name: Write the content
+        working-directory: backend
+        env:
+          DEVALAY_ASTRO_CACHE: ../_astro
+          DEVALAY_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+        run: python scripts/export_static.py ../_site "$SITE" > "$RUNNER_TEMP/log" 2>&1 || { tail -n 1 "$RUNNER_TEMP/log"; exit 1; }
+      - uses: actions/cache/save@v4
+        with:
+          path: _astro
+          key: astro-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Add the website
+        run: |
+          cp -r site/. _site/
+          cp -r docs/screenshots _site/screenshots
+          cp docs/store/banner.png _site/banner.png
+          cp docs/store/icon-512.png _site/icon.png
+          touch _site/.nojekyll
+          cp CONTENT_LICENSES.md "$RUNNER_TEMP/CONTENT_LICENSES.md"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Keep the credits here up to date
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git clone -q --depth 1 "https://github.com/$GITHUB_REPOSITORY" "$RUNNER_TEMP/here"
+          cd "$RUNNER_TEMP/here"
+          cp "$RUNNER_TEMP/CONTENT_LICENSES.md" .
+          date -u +%Y-%m > .published # a change every month keeps GitHub's daily schedule running
+          git add -A
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Credits up to date"
+          git push -q
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

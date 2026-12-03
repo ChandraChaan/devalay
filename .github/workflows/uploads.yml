@@ -1,0 +1,61 @@
+name: Admin panel uploads
+
+# Prepares what the owner added in the admin panel and publishes the app's lists again.
+# Nothing to do most times: then it ends in seconds. "Run workflow" publishes at once.
+on:
+  schedule:
+    - cron: "4-59/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: uploads
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      STORE: https://firestore.googleapis.com/v1/projects/devalay-chandra/databases/(default)/documents
+    steps:
+      - name: Anything new?
+        id: news
+        run: |
+          code=$(curl -sL --retry 3 -o seen.json -w '%{http_code}' "$STORE/contentEdits/_changed")
+          case "$code" in
+            200) echo "key=$(jq -r .updateTime seen.json)" >> "$GITHUB_OUTPUT" ;;
+            404) echo "Nothing added yet." ;;
+            *) echo "The panel answered $code"; exit 1 ;;
+          esac
+      - uses: actions/cache/restore@v4
+        id: done
+        if: steps.news.outputs.key
+        with:
+          path: seen.json
+          key: uploads-${{ steps.news.outputs.key }}
+          lookup-only: true
+      - if: steps.news.outputs.key && steps.done.outputs.cache-hit != 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.SOURCE }}
+          ssh-key: ${{ secrets.SOURCE_KEY }}
+          persist-credentials: false
+      - if: steps.news.outputs.key && steps.done.outputs.cache-hit != 'true'
+        run: sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg && pip install -q pillow numpy
+      - if: steps.news.outputs.key && steps.done.outputs.cache-hit != 'true'
+        id: build
+        run: python backend/scripts/owner_uploads.py build "$RUNNER_TEMP/uploads" > "$RUNNER_TEMP/log" 2>&1 || { tail -n 1 "$RUNNER_TEMP/log"; exit 1; }
+      - if: steps.build.outputs.changed == 'true'
+        run: gh workflow run pages.yml --ref main --repo "$GITHUB_REPOSITORY"
+      - if: steps.news.outputs.key && steps.done.outputs.cache-hit != 'true'
+        run: date > seen.json
+      - if: steps.news.outputs.key && steps.done.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: seen.json
+          key: uploads-${{ steps.news.outputs.key }}
