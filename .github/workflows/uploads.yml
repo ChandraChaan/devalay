@@ -4,7 +4,7 @@ name: Admin panel uploads
 # Nothing to do most times: then it ends in seconds. "Run workflow" publishes at once.
 on:
   schedule:
-    - cron: "4-59/10 * * * *"
+    - cron: "3-59/10 * * * *"
   workflow_dispatch:
 
 permissions:

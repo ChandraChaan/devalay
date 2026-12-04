@@ -3,7 +3,7 @@ name: Website and app content
 # Publishes https://chandrachaan.github.io/devalay every day, just after midnight in India.
 on:
   schedule:
-    - cron: "40 18 * * *" # 00:10 IST
+    - cron: "42 18 * * *" # 00:12 IST
   workflow_dispatch:
 
 permissions:
