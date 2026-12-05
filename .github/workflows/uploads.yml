@@ -46,7 +46,7 @@ jobs:
           ssh-key: ${{ secrets.SOURCE_KEY }}
           persist-credentials: false
       - if: steps.news.outputs.key && steps.done.outputs.cache-hit != 'true'
-        run: sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg && pip install -q pillow numpy
+        run: sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg && pip install -q pillow==13.0.0 numpy==2.5.4
       - if: steps.news.outputs.key && steps.done.outputs.cache-hit != 'true'
         id: build
         run: python backend/scripts/owner_uploads.py build "$RUNNER_TEMP/uploads" > "$RUNNER_TEMP/log" 2>&1 || { tail -n 1 "$RUNNER_TEMP/log"; exit 1; }
