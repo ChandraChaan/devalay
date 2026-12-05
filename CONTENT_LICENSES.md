@@ -166,6 +166,8 @@ put on commercial recordings, so we use none of them.
 
 Since December 2026 each deity's picture in the app (home, Mandir shrine, song and aarti lists) is Devalay's own portrait: `backend/app/seed/data/deity_portraits.json`, made by `backend/scripts/deity_portraits.py` with Google's Gemini image model from Devalay's descriptions of the traditional iconography, released as CC0. The paintings below stay in use as backgrounds for wishes and statuses, and as the picture of any deity without a portrait.
 
+The rashi pictures on the Rashifal screens (`app/assets/rashi/`, four sets of twelve, December 2026) are Devalay's own too: generated with Google's Gemini image model from Devalay's descriptions of the traditional figures (the ram, the bull, the pair, the crab, the lion, the maiden, the scales, the scorpion, the archer, the makara, the water bearer, the two fish), released as CC0.
+
 | Title | Licence | Credit | Source |
 |---|---|---|---|
 | Venkateswara Swamy | CC0 | Bhavna1359 | [Commons](https://commons.wikimedia.org/wiki/File:Tirupati_Balaji_from_delhi_2023.jpg) |
