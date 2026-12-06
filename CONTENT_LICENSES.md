@@ -457,7 +457,7 @@ Square covers made by `backend/scripts/build_song_covers.py` from Devalay's deit
 
 | Cover | Used for | Author | Licence | Source |
 |---|---|---|---|---|
-| adi-shankaracharya | 2 songs | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg) |
+| adi-shankaracharya | 3 songs | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg) |
 | ambika | 1 song | Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Ambika_from_Ravi_Varma_press.jpg) |
 | andhra-temple-gopuram | 2 songs | Adbh266 | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Temple_Gopuram_in_Andhra_Pradesh.jpg) |
 | annapurna | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Shiva_begging_from_Annapurna._Chromolithograph._Wellcome_V0045017.jpg) |
@@ -466,17 +466,14 @@ Square covers made by `backend/scripts/build_song_covers.py` from Devalay's deit
 | ayyappa-mural-huskuru | 2 songs | Kaartic | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Paintings_of_Ayyappan_at_Shree_Dharmashasthagiri_Ayyappa_Swamy_Temple,_Huskuru.jpg) |
 | ayyappa-sabarimala | 2 songs | Chinnareddy435 | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Idol_of_Lord_Ayyappa_in_a_Hall_at_Sabarimala.jpg) |
 | bala-skanda | 2 songs | Unknown authorUnknown author | Public domain | [source](https://commons.wikimedia.org/wiki/File:Balaskandha.jpg) |
-| butter-pot | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | chamundeshwari-gopuram-mysuru | 1 song | Ingo Mehling | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Mysuru_-_Sri_Chamundeswari_Gopuram_Top.jpg) |
 | clay-lamp-in-hand | 2 songs | IM3847 | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Decorative_clay_lamp_during_Diwali_(November_2018).jpg) |
-| cosmic-om | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | dashabhuja-durga-pratima | 1 song | M_Sarkar | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Idol_of_Goddess_Durga_(Ceremonial_Worship)_24.jpg) |
 | deepasthambham-lit | 1 song | Vis M | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Deepasthambham_lit_up.jpg) |
 | dhruva-narayana | 1 song | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Dhruv_Narayan_-_Ravi_Varma_Press.png) |
 | diwali-diya-thali | 2 songs | Fitindia | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Diwali_Pooja_Thali_with_Diya_Decoration.jpg) |
 | diwali-rangoli-2025 | 2 songs | Anushka10patel | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Rangoli_in_diwali_2025.jpg) |
 | diwali-rangoli-with-diyas | 2 songs | Nitesh Gill | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Rangoli_on_Diwali_2020_at_Moga,_Punjab,_India.jpg) |
-| diya-bokeh | 2 songs | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | diya-swastik | 2 songs | Atulbibave | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Panati_or_Diya_on_Diwali_festival.jpg) |
 | durga-kalighat | 1 song | anonymous | CC0 | [source](https://commons.wikimedia.org/wiki/File:India,_Calcutta,_Kalighat_painting,_19th_century_-_Durga_Killing_the_Demon_Mahisha_-_2003.103_-_Cleveland_Museum_of_Art.tif) |
 | durga-kolkata | 1 song | Goutam1962 | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:2019_Durga_Idol_and_decoration_of_Puja_at_Kolkata_01.jpg) |
@@ -491,9 +488,11 @@ Square covers made by `backend/scripts/build_song_covers.py` from Devalay's deit
 | durga-torana | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Durga_slaying_the_Buffalo_Demon_on_a_stand_within_a_torana_s_Wellcome_V0045020.jpg) |
 | dwaraka-tirumala-gopuram | 1 song | iMahesh | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:East_Gopuram_of_Dwaraka_Tirumala_Temple.jpg) |
 | festival-rangoli | 2 songs | SreeramKalyan | CC0 | [source](https://commons.wikimedia.org/wiki/File:A_Beautiful_Rangoli.jpg) |
-| floral-kolam | 1 song | Thamizhpparithi Maari | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:A_floral_line(Kolam).jpg) |
+| floral-kolam | 2 songs | Thamizhpparithi Maari | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:A_floral_line(Kolam).jpg) |
 | gajalakshmi | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Lakshmi_being_annointed_by_elephants._Chromolithograph._Wellcome_V0044934.jpg) |
-| ganesha-ravi | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Ganesha._Chromolithograph._Wellcome_V0044933.jpg) |
+| ganesha-pandal | 1 song | AjayDas | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:The_idol_of_Lord_Ganesha_at_pandals_in_the_Paltan_Bazar_area_of_Dibrugarh_during_the_Ganesh_Chaturthi_celebrations_in_2024_16.jpg) |
+| ganesha-puja | 1 song | Ashish Suryavanshi858 | CC0 | [source](https://commons.wikimedia.org/wiki/File:Ganesh_chaturthi_puja_01.jpg) |
+| ganesha-ravi | 3 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Ganesha._Chromolithograph._Wellcome_V0044933.jpg) |
 | ganesha-siddhi-buddhi | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Ganesha_and_his_two_wives,_Siddhi_and_Buddhi,_surrounded_by_Wellcome_V0045084.jpg) |
 | ganga-aarti-varanasi | 2 songs | Jorge Royan | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:India_-_Varanasi_puja_ceremony_-_1772.jpg) |
 | ganga-with-baby-bhishma | 1 song | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Ganga_and_Bhishma.jpg) |
@@ -505,49 +504,41 @@ Square covers made by `backend/scripts/build_song_covers.py` from Devalay's deit
 | jagannath-kalighat | 1 song | anonymous | CC0 | [source](https://commons.wikimedia.org/wiki/File:India,_Calcutta,_Kalighat_painting,_19th_century_-_Jagannatha_Trio_-_2003.135.b_-_Cleveland_Museum_of_Art.tif) |
 | jagannath-pattachitra | 2 songs | Aaronwarnerella | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Pattachitra_art.jpg) |
 | jagannath-temple-at-night-puri | 2 songs | Kalyanpuranand | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Lord_Jagannath_temple_at_night.jpg) |
-| jagannath-temple-shikhara-puri | 1 song | Ranjityogi | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Western_side_of_lord_jagannath_temple.JPG) |
-| jai-shri-ram | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| jagannath-temple-shikhara-puri | 2 songs | Ranjityogi | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Western_side_of_lord_jagannath_temple.JPG) |
 | kalki-avatar | 1 song | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Kalki_Avatar_by_Ravi_Varma.jpg) |
 | kalyana-venkateswara | 1 song | Agasthyathepirate | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Srinivasamangapuram_Temple_utsavamurti_-Tirupati.jpg) |
-| karthigai-deepam-kolam | 1 song | ItsShanMani | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Special_Kolam_with_Agal_vilakku_(Oil_Lamp)_for_Kaarthigai_Deepam.jpg) |
+| karthigai-deepam-kolam | 2 songs | ItsShanMani | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Special_Kolam_with_Agal_vilakku_(Oil_Lamp)_for_Kaarthigai_Deepam.jpg) |
 | karthigai-vilakku | 1 song | எஸ்ஸார் | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Karthigai_Vilakku.jpg) |
 | karthika-deepam | 1 song | Greeshma sai | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Karthika_Deepam.jpg) |
-| karthika-deepam-flames | 1 song | Devilal | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Karthika_Deepam_BN3Q6336.jpg) |
+| karthika-deepam-flames | 2 songs | Devilal | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Karthika_Deepam_BN3Q6336.jpg) |
 | kausalya-and-baby-rama | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Rama_and_his_mother_with_a_parrot_Wellcome_V0045062.jpg) |
 | kirata-shiva-and-parvati | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Shiva_as_a_Kirat_(tribal_Bhil_huntsman)_with_a_huntswoman._C_Wellcome_V0045125.jpg) |
-| kolam-sankranti | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| konark-wheel | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | krishna-braids-radha-s-hair | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Krishna_combing_Radha%27s_hair_with_attendant_in_the_backgroun_Wellcome_V0045055.jpg) |
 | krishna-on-yashoda-s-lap | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Krishna_as_an_infant_on_Yasoda%27s_lap_playing_with_a_cow_and_Wellcome_V0045098.jpg) |
 | krishna-yashoda | 3 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Krishna_as_an_infant_sitting_on_Yasoda%27s_lap_with_a_female_a_Wellcome_V0045099.jpg) |
 | kurma-avatar | 1 song | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Kurma_Avatar_by_Raja_Ravi_Varma.jpg) |
-| laddu-gopal | 3 songs | The open draft | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Decorated_idol_of_Lord_Krishna_(Laddu_Gopal)_in_home_shrine,_India.jpg) |
+| laddu-gopal | 4 songs | The open draft | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Decorated_idol_of_Lord_Krishna_(Laddu_Gopal)_in_home_shrine,_India.jpg) |
 | lakshmi-1930 | 1 song | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Lakshmi,_by_Raja_Ravi_Varma,_1930s.jpg) |
 | lakshmi-gold | 1 song | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Lakshmi_Embellished,_by_Ravi_Varma_Press,_edit.jpg) |
 | lakshmi-lotus | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Lakshmi_on_her_lotus_in_the_water_with_elephant._Chromolitho_Wellcome_V0045127.jpg) |
 | lakshmi-narayana | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Vishnu_and_Lakshmi_attended_by_Garuda_and_two_attendants._Ch_Wellcome_V0045051.jpg) |
 | lotus-bud-2 | 2 songs | Subhrajyoti07 | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera,_also_known_as_Indian_lotus_in_bud_stage_(Image_7_of_7).jpg) |
-| lotus-mandala | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | manasa-devi | 2 songs | Unknown artistUnknown artist | Public domain | [source](https://commons.wikimedia.org/wiki/File:Manasa_Devi.jpg) |
-| meenakshi-amman-gopuram | 1 song | Maddy lens | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Tower_of_Meenakshi_amman_temple.jpg) |
+| matsya-narayana | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Vishnu_in_the_form_of_a_fish_Wellcome_V0046243.jpg) |
+| meenakshi-amman-gopuram | 2 songs | Maddy lens | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Tower_of_Meenakshi_amman_temple.jpg) |
 | meenakshi-gopuram | 2 songs | Mamichaelraj | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:MEENAKSHI_TEMPLE-_WEST_TOWER.jpg) |
-| modak-ganapati | 2 songs | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | murugan-gold | 1 song | Shesmax | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Batu_Caves,_Lord_Murugan_Statue._2019-12-01_10-49-22.jpg) |
 | murugan-ravi | 3 songs | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Murugan_by_Raja_Ravi_Varma.jpg) |
-| namam-amoled | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| namam-garland | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | narasimha-avatar | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Narasimha_disembowelling_Hiranyakasipu_in_front_of_his_son_a_Wellcome_V0045067.jpg) |
-| nataraja | 3 songs | Unknown | CC0 | [source](https://commons.wikimedia.org/wiki/File:Clevelandart_1930.331.jpg) |
-| navaratri-diyas | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| om-glow | 3 songs | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| om-neon | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| nataraja | 4 songs | Unknown | CC0 | [source](https://commons.wikimedia.org/wiki/File:Clevelandart_1930.331.jpg) |
+| nataraja-bronze | 1 song | Unknown | CC0 | [source](https://commons.wikimedia.org/wiki/File:MET_DP221499.jpg) |
 | parvati-nurses-baby-ganesha | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Parvati_enthroned_nursing_Ganesha._Watercolour_drawing._Wellcome_V0045157.jpg) |
-| pink-lotus-bud-on-stem | 1 song | Aliva Sahoo | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Pink_Lotus_Flower_Bud.jpg) |
-| pink-lotus-in-bloom | 1 song | Nowforever | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Pink_lotus_flower.jpg) |
-| pink-water-lily | 1 song | Maneesha Shetty | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Indian_Lotus_-_Pink_color.jpg) |
+| pink-lotus-bud-on-stem | 2 songs | Aliva Sahoo | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Pink_Lotus_Flower_Bud.jpg) |
+| pink-lotus-in-bloom | 2 songs | Nowforever | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Pink_lotus_flower.jpg) |
+| pink-water-lily | 2 songs | Maneesha Shetty | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Indian_Lotus_-_Pink_color.jpg) |
 | pongal-kolam | 2 songs | This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but… | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Kolam_Pongal_1stMain_Uthandi_Jan23_A7C_04891.jpg) |
 | portrait-durga-darshan | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| portrait-durga-oil | 4 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| portrait-durga-oil | 5 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-ganesha-darshan | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-ganesha-divine | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-ganesha-oil | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
@@ -566,18 +557,18 @@ Square covers made by `backend/scripts/build_song_covers.py` from Devalay's deit
 | portrait-rama-divine | 6 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-rama-oil | 6 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-saraswati-divine | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| portrait-saraswati-oil | 1 song | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| portrait-saraswati-oil | 2 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-shani-darshan | 1 song | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-shani-oil | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-shiva-darshan | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-shiva-divine | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-shiva-oil | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| portrait-surya-darshan | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| portrait-surya-divine | 5 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| portrait-surya-oil | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| portrait-surya-darshan | 4 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| portrait-surya-divine | 6 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| portrait-surya-oil | 6 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-venkateswara-darshan | 6 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| portrait-venkateswara-divine | 4 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| portrait-venkateswara-oil | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| portrait-venkateswara-divine | 6 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| portrait-venkateswara-oil | 5 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-vishnu-darshan | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-vishnu-divine | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | portrait-vishnu-oil | 3 songs | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
@@ -585,39 +576,29 @@ Square covers made by `backend/scripts/build_song_covers.py` from Devalay's deit
 | radha-krishna-mandir | 1 song | AjayDas | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Idol_of_Radha_Krishna_inside_the_main_sanctum_of_Radha_Krishna_temple,_Dibrugarh_02.jpg) |
 | raja-gopura-mm-hills | 2 songs | Vedamurthy J | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Raja_Gopura,_M_M_Hills.jpg) |
 | ram-lalla-murti | 1 song | Anushka10patel | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Statue_of_Ram_lalla_in_prayagraj_mahakhumb.jpg) |
-| ram-naam | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | ram-pattabhishekam | 3 songs | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Ramapanchayan,_Raja_Ravi_Varma_(Lithograph).jpg) |
-| rama-darbar | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Rama_enthroned_with_Sita_surrounded_by_Hanuman,_Garuda,_Kris_Wellcome_V0045089.jpg) |
+| rama-darbar | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Rama_enthroned_with_Sita_surrounded_by_Hanuman,_Garuda,_Kris_Wellcome_V0045089.jpg) |
 | rama-frees-ahalya | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Ahalya_the_nymph_being_released_from_a_curse_by_Rama_and_Lak_Wellcome_V0045094.jpg) |
 | rama-nashik | 1 song | Rangnath Wakchaure | Public domain | [source](https://commons.wikimedia.org/wiki/File:Lord_Rama_Statue_Nashik.jpg) |
 | rama-s-royal-assembly | 1 song | Ravi Varma Press | CC0 | [source](https://commons.wikimedia.org/wiki/File:Uttara_Rama_Charitra,_The_Assembly_of_Rama_MET_DP702158.jpg) |
 | rama-shiva-dhanus | 2 songs | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Ravi_Varma-Rama-breaking-bow.jpg) |
 | rangoli-with-diyas | 2 songs | Sunidhi243 | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Rangoli_during_diwali.jpg) |
-| sabarimala-steps | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| seven-hills | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| shankh-chakra | 2 songs | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | shiva-as-the-yogi-of-the-forest | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:A_huntress_coming_across_Shiva_as_a_yogi._Chromolithograph._Wellcome_V0045074.jpg) |
+| shiva-awaits-his-bride | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Shiva_waiting_for_the_arrival_of_his_bride_Parvati._Chromoli_Wellcome_V0045025.jpg) |
 | shiva-gangadhara | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Gang%C4%81_and_the_river_Ganges_falling_from_heaven,_while_S_Wellcome_V0045134.jpg) |
 | shiva-kailasa | 3 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Shiva,_Parvati_and_Ganesha_enthroned_on_Mount_Kailas_with_Na_Wellcome_V0045136.jpg) |
 | shiva-markandeya | 1 song | Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Markandeya_(cropped).jpg) |
 | shiva-s-wedding-procession | 1 song | M. V. Dhurandhar | Public domain | [source](https://commons.wikimedia.org/wiki/File:Dhurandhar_ShivasProcession.jpg) |
-| shivling-bilva | 2 songs | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| shri-jagannath-temple-puri | 1 song | Abhishek Barua | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Shri_Jagannath_Temple,Puri.jpg) |
+| shri-jagannath-temple-puri | 2 songs | Abhishek Barua | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Shri_Jagannath_Temple,Puri.jpg) |
 | shri-shri-durga | 1 song | Chore Bagan Art Studio | CC0 | [source](https://commons.wikimedia.org/wiki/File:Shri_Shri_Durga_MET_DP-16219-015.jpg) |
-| sita-in-the-forest | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Sita_in_exile._Chromolithograph_by_R._Varma._Wellcome_V0045095.jpg) |
+| sita-in-the-forest | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Sita_in_exile._Chromolithograph_by_R._Varma._Wellcome_V0045095.jpg) |
 | sita-rama-hanuman | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Rama_and_Sita_enthroned_attended_by_Hanuman,_Bharata_and_Lak_Wellcome_V0045046.jpg) |
 | subrahmanya-peacock | 2 songs | Unknown (production) | Public domain | [source](https://commons.wikimedia.org/wiki/File:The_god_Subrahmanya,_the_god_of_war..jpg) |
 | surya-bhagavan | 1 song | Unknown authorUnknown author | Public domain | [source](https://commons.wikimedia.org/wiki/File:Suryabhagavan.jpg) |
-| surya-mandala | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | surya-ratha | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Surya_the_sun_deity_driving_in_his_chariot._Gouache_drawing._Wellcome_V0045217.jpg) |
-| surya-udaya | 3 songs | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| tirumala-namam | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | tirumala-temple-entrance | 1 song | Nikhilb239 | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Tirumala_Venkateswara_temple_entrance_09062015.JPG) |
-| toran-kalash | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| trishul-moon | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | varaha-avatar | 1 song | The Ravi Udaya Vijaya Press Ghatkoper, Raja Ravi Varma | Public domain | [source](https://commons.wikimedia.org/wiki/File:Varaha_Raja_Ravi_Varma.jpg) |
 | vasavi-matha-raja-gopuram | 2 songs | Mukesh721 | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Front_view_of_Raja_Gopuram,_Vasavi_matha_temple_(old).jpg) |
-| veena-lotus | 1 song | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | venkateswara-tanjore | 2 songs | Iramuthusamy | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Tanjore_Paintings_Venkateshwara.jpg) |
 | venkateswara-tirumala | 2 songs | Bhavna1359 | CC0 | [source](https://commons.wikimedia.org/wiki/File:Tirupati_Balaji_from_delhi_2023.jpg) |
 | virupaksha-gopuram-hampi | 2 songs | Ingo Mehling | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_-_Gopuram_-_Detail_-_1.jpg) |
@@ -625,6 +606,7 @@ Square covers made by `backend/scripts/build_song_covers.py` from Devalay's deit
 | vishnu-ananta | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Vishnu_flanked_by_two_wives_resting_on_Shesa,_the_serpent_on_Wellcome_V0045133.jpg) |
 | vishnu-ksheerasagara | 2 songs | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Vishnu_resting_on_the_ocean_accompanied_by_Lakshmi,_Tumbara,_Wellcome_V0045080.jpg) |
 | vitthal | 2 songs | Himanshukholkute | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Lord_Vithal_.jpg) |
+| vitthala-enthroned | 1 song | Unknown | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Vishnu_portrayed_as_in_a_Maharastra_temple_with_Hanuman_and_Wellcome_V0045076.jpg) |
 
 <!-- songs:end -->
 
@@ -632,12 +614,28 @@ Square covers made by `backend/scripts/build_song_covers.py` from Devalay's deit
 
 ## Ringtones, wallpapers, WhatsApp status and meditation (`media-sections-v1` to `v4`)
 
-Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `premium_designs.py`, `synth_tones.py`, `studio_tones.py` and `status_motion.py`); the files are assets of the `media-sections-v1` to `media-sections-v4` GitHub releases and the catalogue is `app/assets/data/sections.json`. Wallpapers are cropped and composed for phone screens; tones are trimmed, loudness-normalised and faded; status videos combine the art and audio credited below. Devalay's own designs (including the Premium Studio wallpapers), studio tones, motion statuses and soundscapes are CC0; the studio mantra loops use CC0 chant recordings credited below. The deity portraits of the Premium wallpaper collection (`deity_portraits.py`) are generated for Devalay with Google's Gemini image model from Devalay's own descriptions of the traditional iconography, each checked by eye, and are released as CC0. The classic paintings that stayed in the catalogue are cut to fill the screen by `fullscreen_paintings.py`. The status videos (`status_films.py`) animate the portraits with Google's Gemini video model and carry songs composed with Google Lyria on traditional words; both are CC0.
+Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `premium_designs.py`, `synth_tones.py`, `studio_tones.py` and `status_motion.py`); the files are assets of the `media-sections-v1` to `media-sections-v4` GitHub releases and the catalogue is `app/assets/data/sections.json`. Wallpapers are cropped and composed for phone screens; tones are trimmed, loudness-normalised and faded; status videos combine the art and audio credited below. Devalay's own designs (including the Premium Studio wallpapers), studio tones, motion statuses and soundscapes are CC0; the studio mantra loops use CC0 chant recordings credited below. The deity portraits of the Premium wallpaper collection (`deity_portraits.py`) are generated for Devalay with Google's Gemini image model from Devalay's own descriptions of the traditional iconography, each checked by eye, and are released as CC0. The Cinematic wallpapers (`film_wallpapers.py`) are made the same way in the look of film key art: no film, poster or actor is copied or depicted. The classic paintings that stayed in the catalogue are cut to fill the screen by `fullscreen_paintings.py`. The status videos (`status_films.py`) animate the portraits with Google's Gemini video model and carry songs composed with Google Lyria on traditional words; both are CC0. The sung ringtones (`sung_tones.py`) are those songs cut as ringtones, without the films' bells.
 
 ### Wallpapers
 
 | Item | Author | Licence | Source |
 |---|---|---|---|
+| Sri Venkateswara, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Maha Vishnu, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Maha Lakshmi, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Lord Shiva, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Ganesha, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Lord Murugan, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Durga Devi, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Kali Mata, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Rama, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Hanuman, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Krishna, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Radha Krishna, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Saraswati Devi, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Surya Bhagavan, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Shani Dev, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Dattatreya, Cinematic (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Sri Venkateswara Darshan (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Sri Krishna, Divine Light (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Sri Ganesha Darshan (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
@@ -933,56 +931,85 @@ Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `p
 
 | Item | Author | Licence | Source |
 |---|---|---|---|
-| Shri Ram Jai Ram | Shobhika (Freesound) | CC BY 3.0 | [source](https://freesound.org/people/Shobhika/sounds/521230/) |
-| Sri Rudram | VedadhayanaGosthi | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:07-RUDRA_PRASNAM-MANTRA_MANJUSHA.ogg) |
-| Sri Suktam | VedadhayanaGosthi | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:06-SREE_SUKTHAM-MANTRA_MANJUSHA.ogg) |
-| Devi Suktam | VedadhayanaGosthi | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:04-DEVI_SUKTHAM-MANTRA_MANJUSHA.ogg) |
-| Mandir Aarti (Premium) | Devalay, with recordings by LoopUdu, barryshamir, grololo, rsn267 (Freesound) | CC0 | [source](https://freesound.org/people/rsn267/sounds/746592/) |
-| Ram Dhun (Harmonium) (Premium) | Devalay, with recordings by donyaquick (Freesound) | CC0 | [source](https://freesound.org/people/donyaquick/sounds/330410/) |
-| Mahadev Beat (Premium) | Devalay, with recordings by rsn267 (Freesound) | CC0 | [source](https://freesound.org/people/rsn267/sounds/746592/) |
-| Deepam (Classic) (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Festive Sitar (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Om Chant | Devalay, with recordings by ApeironMedia, sankalp (Freesound) | CC0 | [source](https://freesound.org/people/ApeironMedia/sounds/445246/) |
-| Shankh and Ghanta | Devalay, with recordings by barryshamir, rsn267 (Freesound) | CC0 | [source](https://freesound.org/people/rsn267/sounds/746592/) |
-| Temple Hand Bells | Devalay, with recordings by LoopUdu, barryshamir, grololo (Freesound) | CC0 | [source](https://freesound.org/people/LoopUdu/sounds/271627/) |
-| Krishna Kirtan (Harmonium) | Devalay, with recordings by donyaquick (Freesound) | CC0 | [source](https://freesound.org/people/donyaquick/sounds/330410/) |
-| Devi Bhajan (Harmonium) | Devalay, with recordings by donyaquick (Freesound) | CC0 | [source](https://freesound.org/people/donyaquick/sounds/330410/) |
-| Krishna Flute Beat | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Ganesha Dhol Beat | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Festive Santoor | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Tulasi (Classic) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Ghanti Tune (Classic) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Kalyani (Classic) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Double Ghanti | Devalay, with recordings by iluppai (Freesound) | CC0 | [source](https://freesound.org/people/iluppai/sounds/148849/) |
-| Shankh | Devalay, with recordings by rsn267 (Freesound) | CC0 | [source](https://freesound.org/people/rsn267/sounds/746592/) |
-| Harmonium Chime | Devalay, with recordings by donyaquick (Freesound) | CC0 | [source](https://freesound.org/people/donyaquick/sounds/330410/) |
-| Ghanta Strike | Devalay, with recordings by barryshamir (Freesound) | CC0 | [source](https://freesound.org/people/barryshamir/sounds/876449/) |
-| Hand Bell | Devalay, with recordings by LoopUdu (Freesound) | CC0 | [source](https://freesound.org/people/LoopUdu/sounds/271627/) |
+| Mangal Aarti (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sita Ram Dhun (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Deepam Melody (Premium) | Devalay (AI-generated music) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Festive Melody (Premium) | Devalay (AI-generated music) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Shiva Sitar (Premium) | Devalay (AI-generated music) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Mahadev Beat (Premium) | Devalay (AI-generated music) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Yada Yada Hi Dharmasya (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Ramachandraya Mangalam (Premium) | Devalay (AI-generated song, words by Bhadrachala Ramadasu, 17th century) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Gangadhara Gauripate (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Anjaneya Veera Anjaneya (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Om Namah Shivaya (Damru) (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Om Namo Narayanaya (Shankh) (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Rama Jaya Rama (Tabla) (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Om Namo Venkatesaya (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Shubham Karoti Kalyanam (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Om Namo Bhagavate Vasudevaya (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Murali Manohar (Premium) | Devalay, with bansuri notes by sankalp (Freesound) | CC BY 4.0 | [source](https://freesound.org/people/sankalp/sounds/179693/) |
-| Shiva Sitar (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Santoor of the Hills (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Mangal Shehnai (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Veena for Saraswati (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Tirumala Flute and Bells (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Vrindavan Flute (Premium) | Devalay, with bansuri notes by sankalp (Freesound) | CC BY 4.0 | [source](https://freesound.org/people/sankalp/sounds/179693/) |
-| Sandhya Sitar (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Durga Bansuri (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Lakshmi Santoor (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Ayodhya Shehnai (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Sunrise Bansuri | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Ganesha Veena | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Srinivasa Govinda (Govinda Namalu) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Subrahmanyam Subrahmanyam | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Mahalakshmi Jaya Lakshmi | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Om Sai Namo Namah | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Gopala Gopala | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Hara Hara Mahadeva Shambho | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jaya Jaya Durge Jaya Bhavani | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Rama Rama Rama Nama Tarakam | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Digambara Digambara | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Ayyappa Swami Ayyappa | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Bhakti Flute | Devalay (AI-generated music) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Temple Melody | Devalay (AI-generated music) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Temple Bells at Dawn | Devalay (AI-generated music) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Aarti Bells | Devalay (AI-generated music) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Venkatesa Srinivasa | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Achyuta Ananta Govinda | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Swamiye Saranam Ayyappa | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jaya Narasimha | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sarva Mangala Mangalye | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Gajanana Gajanana | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Bhakti Violin | Devalay (AI-generated music) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Epic Temple Theme | Devalay (AI-generated music) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jai Jai Hanuman | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Om Gam Ganapataye Namaha | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Om Sri Mahalakshmyai Namaha | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Krishna Govinda Hare Murare | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Om Suryaya Namaha | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Om Saravanabhavaya Namaha | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Saraswati Namastubhyam | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Gurur Brahma Gurur Vishnu | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jai Bajrangbali (Tabla) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Karagre Vasate Lakshmi | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Radhe Radhe | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jai Surya Dev | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Mangalam Bhagavan Vishnu | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Rudram | VedadhayanaGosthi | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:07-RUDRA_PRASNAM-MANTRA_MANJUSHA.ogg) |
+| Sri Suktam | VedadhayanaGosthi | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:06-SREE_SUKTHAM-MANTRA_MANJUSHA.ogg) |
+| Devi Suktam | VedadhayanaGosthi | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:04-DEVI_SUKTHAM-MANTRA_MANJUSHA.ogg) |
+| Om Chant | Devalay, with recordings by ApeironMedia, sankalp (Freesound) | CC0 | [source](https://freesound.org/people/ApeironMedia/sounds/445246/) |
+| Shankh and Ghanta | Devalay, with recordings by barryshamir, rsn267 (Freesound) | CC0 | [source](https://freesound.org/people/rsn267/sounds/746592/) |
+| Temple Hand Bells | Devalay, with recordings by LoopUdu, barryshamir, grololo (Freesound) | CC0 | [source](https://freesound.org/people/LoopUdu/sounds/271627/) |
+| Krishna Kirtan (Harmonium) | Devalay, with recordings by donyaquick (Freesound) | CC0 | [source](https://freesound.org/people/donyaquick/sounds/330410/) |
+| Devi Bhajan (Harmonium) | Devalay, with recordings by donyaquick (Freesound) | CC0 | [source](https://freesound.org/people/donyaquick/sounds/330410/) |
+| Double Ghanti | Devalay, with recordings by iluppai (Freesound) | CC0 | [source](https://freesound.org/people/iluppai/sounds/148849/) |
+| Shankh | Devalay, with recordings by rsn267 (Freesound) | CC0 | [source](https://freesound.org/people/rsn267/sounds/746592/) |
+| Harmonium Chime | Devalay, with recordings by donyaquick (Freesound) | CC0 | [source](https://freesound.org/people/donyaquick/sounds/330410/) |
+| Ghanta Strike | Devalay, with recordings by barryshamir (Freesound) | CC0 | [source](https://freesound.org/people/barryshamir/sounds/876449/) |
+| Hand Bell | Devalay, with recordings by LoopUdu (Freesound) | CC0 | [source](https://freesound.org/people/LoopUdu/sounds/271627/) |
 | Veer Hanuman Sitar | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Surya Bansuri | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Bell Chimes | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Gayatri Mantra (loop) | Devalay, with the chant by Wilfredor | CC0 | [source](https://commons.wikimedia.org/wiki/File:Gayatri_mantra.ogg) |
 | Guru Stotram (loop) | Devalay, with the chant by Swami Atmananda | CC0 | [source](https://commons.wikimedia.org/wiki/File:Sanskrit_Chanting_Guru_Stotram.ogg) |
 | Ganpati Vandana (loop) | Devalay, with the chant by Shri hari om sharan ji | CC0 | [source](https://commons.wikimedia.org/wiki/File:Aarti_Puja,_Ganpati_Vandana.ogg) |
 | Aarti Chant (loop) | Devalay, with the chant by Aarti Shri Radha Govind Dev Ji, Jaipur | CC0 | [source](https://commons.wikimedia.org/wiki/File:Sanskrit_chanting_for_Aarti_Puja_Prayer_-_Female_Voice.ogg) |
 | Ghanti Ting | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Sitar Pluck | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Bansuri Call | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Santoor Sparkle | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Shehnai Call | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Veena Ping | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Mandolin Rama | U. Srinivas (mandolin) · Saregama | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Tatvameruga_-_U.Srinivas_(Raga_Garudahwani)_Tyagaraja_Carnatic_classical_music.ogg) |
 | Brahma Kadigina Padamu | M.S. Subbulakshmi · Saregama | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Brahma_Kadigina_Paadamu_By_MS_Subbulakshmi_with_Lyrics_-_Annamacharya_Keerthis.webm) |
@@ -995,45 +1022,29 @@ Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `p
 | Shiva Panchakshara | M.S. Subbulakshmi · Saregama | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Most_Powerful_Shivan_Song_-_M.S._Subbulakshmi_-_Siva_Panchakshara_Stotram_-_Carnatic_Classical_Music.webm) |
 | Ganesha Pancharatnam | M.S. Subbulakshmi · Saregama | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Ganesh_Chaturthi_Special_Bhajan%2C_M.S._Subbulakshmi%2C_Ganesha_Pancharatnam%2C_Carnatic_Classical_Music.webm) |
 | Jagadananda Karaka | M.S. Subbulakshmi · Saregama (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Divine_Melodies_of_M.S.Subbulakshmi_-_Srimannarayan_-_Kurai_Onrum_Illai_-_Carnatic_Music.webm) |
-| Nanati Batuku | M.S. Subbulakshmi · Saregama (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Annamacharya%27s_Greatest_Hits_Collection_-_M.S._Subblakshmi_-_Namo_Narayanaya_-_Carnatic_Music.webm) |
-| Cheri Yashodaku | M.S. Subbulakshmi · Saregama (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Sri_Annamacharya_Devotional_Songs_-_M.S._Subblakshmi_-_Deva_Devam_Bhaje_-_Carnatic_Classical_Music.webm) |
 | Rara Chinnanna | M.S. Subbulakshmi, Radha Vishwanathan · Saregama (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Sri_Annamacharya_Samkirtanas_-_M.S._Subbulakshmi_-_Radha_Vishwanathan_-_Carnatic_Classical_Music.webm) |
-| Bantu Reeti | M.S. Subbulakshmi · Saregama (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Divine_Melodies_of_M.S.Subbulakshmi_-_Srimannarayan_-_Kurai_Onrum_Illai_-_Carnatic_Music.webm) |
 | Durga Pancharatnam | M.S. Subbulakshmi · Saregama (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Top_5_Morning_Stotram_-_M.S_Subbulakshmi_-_Ganesa_Pancharatnam_-_Lakshmi_Ashtothram_-_Carnatic_Music.webm) |
 | Vishnu Sahasranamam | M.S. Subbulakshmi, Radha Viswanathan · Saregama (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Sacred_Melodies_of_Lord_Vishnu_-_M.S._Subbulakshmi%2C_Radha_Viswanathan_-_Carnatic_Classical_Music.webm) |
 | Lingashtakam | Vaish@26 | CC0 | [source](https://commons.wikimedia.org/wiki/File:%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B2%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%95%E0%A4%AE%E0%A5%8D.ogg) |
 | Sri Chamakam | VedadhayanaGosthi | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:08-CHAMPAKA_PRASNAM-MANTRA_MANJUSHA.ogg) |
 | Pratah Suktam | VedadhayanaGosthi | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:02-PRATHAHA_SUKTHAM-MANTRA_MANJUSHA.ogg) |
-| Sri Damodarashtakam | Swami B.A. Paramadvaiti | Public domain | [source](https://commons.wikimedia.org/wiki/File:Sri_Damodarastaka_Swami_BA_Paramadvaiti.ogg) |
 | Hari Haraye Namah Krishna | A.C. Bhaktivedanta Swami Prabhupada | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Hari_Haraye_Namah_Krsna_(Nama_Sankirtana)_by_Narottama_Dasa.ogg) |
-| Kandu Kandenirikkum | M.S. Subbulakshmi · Saregama | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Kandu_Kandenirikkum_-_Lyric_Video_M.S._Subbulakshmi_Poonthanam_Namboothiri.webm) |
-| Naneke Badavanu | M.S. Subbulakshmi · Saregama | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Naneke_Badavanu_With_Lyrics_By_M_S_Subbulakshmi_Purandara_Das_Keerthanas.webm) |
-| Varuga Varugave | M.S. Subbulakshmi · Saregama | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Varuga_Varugave_with_Lyrics_by_M_S_Subbulakshmi.webm) |
 | Sri Nilotpala Nayike (Veena) | L. Ramakrishnan | CC0 | [source](https://commons.wikimedia.org/wiki/File:Shri_Nilotpala_Nayike,_rendered_on_the_Veena_by_L_Ramakishnan.ogg) |
 | Haratanaya Sree (Veena) | Veena Kinhal | Public domain | [source](https://commons.wikimedia.org/wiki/File:Veena_Kinhal,_song_Haratanaya_Sree,_from_the_album_%27%22Tribute_to_Veena_Raja_Rao%22.ogg) |
-| Maloon Maruganai (Viruttam) | Lakshmi Venkataraman | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:22MaloonMaruganaiViruthamBhairavi.wav) |
-| Thiruvenkatamudaiyan Thiruppalliyezhuchi (Venkatesa Suprabhatam in Tamil) | M.S. Subbulakshmi (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Best_Songs_of_M_S_Subbulakshmi,_Carnatic_Classical_Music,_Bhaja_Govindham,_Lakshmi_Ashtothram.webm) |
 | Sri Maha Ganapathi (Dikshitar) | M.S. Subbulakshmi (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Best_Songs_of_M_S_Subbulakshmi,_Carnatic_Classical_Music,_Bhaja_Govindham,_Lakshmi_Ashtothram.webm) |
 | Rama Bhaja | M.S. Subbulakshmi (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Best_Songs_of_M_S_Subbulakshmi,_Carnatic_Classical_Music,_Bhaja_Govindham,_Lakshmi_Ashtothram.webm) |
 | Sri Varalakshmi Namastubhyam (Dikshitar) | M.S. Subbulakshmi (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Best_Songs_of_M_S_Subbulakshmi,_Carnatic_Classical_Music,_Bhaja_Govindham,_Lakshmi_Ashtothram.webm) |
 | Sri Shanmukha | M.S. Subbulakshmi (with Aarti Kannan on Shanmukha Kavacham and Kumara Stavam) (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Best_of_Murugan_Songs_-_M.S._Subbulakshmi_-_Sri_Shanmukha_-_Saravana_Bhava_Guhaney_-_Carnatic_Music.webm) |
-| Shanmukha Kavacham | M.S. Subbulakshmi (with Aarti Kannan on Shanmukha Kavacham and Kumara Stavam) (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Best_of_Murugan_Songs_-_M.S._Subbulakshmi_-_Sri_Shanmukha_-_Saravana_Bhava_Guhaney_-_Carnatic_Music.webm) |
 | Kumara Stavam | M.S. Subbulakshmi (with Aarti Kannan on Shanmukha Kavacham and Kumara Stavam) (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Best_of_Murugan_Songs_-_M.S._Subbulakshmi_-_Sri_Shanmukha_-_Saravana_Bhava_Guhaney_-_Carnatic_Music.webm) |
-| Aadi Velli | Bombay Jayashri (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Bhakti_Sangeetham_by_Bombay_Jayashri_-_Aadi_Velli_-_Puththam_Puthumalar_-_Carnatic_Classical_Music.webm) |
-| Puththam Puthumalar | Bombay Jayashri (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Bhakti_Sangeetham_by_Bombay_Jayashri_-_Aadi_Velli_-_Puththam_Puthumalar_-_Carnatic_Classical_Music.webm) |
-| Agaththinil | Bombay Jayashri (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Bhakti_Sangeetham_by_Bombay_Jayashri_-_Aadi_Velli_-_Puththam_Puthumalar_-_Carnatic_Classical_Music.webm) |
 | Ther Asaiya | Bombay Jayashri (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Bhakti_Sangeetham_by_Bombay_Jayashri_-_Aadi_Velli_-_Puththam_Puthumalar_-_Carnatic_Classical_Music.webm) |
 | Deiva Manam | Bombay Jayashri (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Bhakti_Sangeetham_by_Bombay_Jayashri_-_Aadi_Velli_-_Puththam_Puthumalar_-_Carnatic_Classical_Music.webm) |
-| Poi Sugam | Bombay Jayashri (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Bhakti_Sangeetham_by_Bombay_Jayashri_-_Aadi_Velli_-_Puththam_Puthumalar_-_Carnatic_Classical_Music.webm) |
 | Sri Mahaganapathi (flute) | Dr. N. Ramani (flute), with R. Thiagarajan and R. Athul Kumar (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Divine_Flute_Melodies_-_Dr._N._Ramani_-_Varnam_-_Thillana_-_Carnatic_Classical_Instrumental_Music.webm) |
 | Varnam (flute) | Dr. N. Ramani (flute), with R. Thiagarajan and R. Athul Kumar (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Divine_Flute_Melodies_-_Dr._N._Ramani_-_Varnam_-_Thillana_-_Carnatic_Classical_Instrumental_Music.webm) |
-| Vara Raga Layagnulu (flute) | Dr. N. Ramani (flute), with R. Thiagarajan and R. Athul Kumar (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Divine_Flute_Melodies_-_Dr._N._Ramani_-_Varnam_-_Thillana_-_Carnatic_Classical_Instrumental_Music.webm) |
 | Varaleela (flute) | Dr. N. Ramani (flute), with R. Thiagarajan and R. Athul Kumar (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Divine_Flute_Melodies_-_Dr._N._Ramani_-_Varnam_-_Thillana_-_Carnatic_Classical_Instrumental_Music.webm) |
 | E Thavuna Nerchitivo (flute) | Dr. N. Ramani (flute), with R. Thiagarajan and R. Athul Kumar (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Divine_Flute_Melodies_-_Dr._N._Ramani_-_Varnam_-_Thillana_-_Carnatic_Classical_Instrumental_Music.webm) |
 | Entha Muddho (flute) | Dr. N. Ramani (flute), with R. Thiagarajan and R. Athul Kumar (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Divine_Flute_Melodies_-_Dr._N._Ramani_-_Varnam_-_Thillana_-_Carnatic_Classical_Instrumental_Music.webm) |
 | Tum Meri Rakho Laaj Hari (flute) | Dr. N. Ramani (flute), with R. Thiagarajan and R. Athul Kumar (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Divine_Flute_Melodies_-_Dr._N._Ramani_-_Varnam_-_Thillana_-_Carnatic_Classical_Instrumental_Music.webm) |
 | Santhana Gopalakrishnam (Dikshitar) | Sanjay Subrahmanyan (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Muthuswami_Dikshitar_Krithis,_Sanjay_Subrahmanyan,_Santhanagopalakrishnam,_Carnatic_Songs.webm) |
-| Tyagaraja Palayasumam (Dikshitar) | Sanjay Subrahmanyan (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Muthuswami_Dikshitar_Krithis,_Sanjay_Subrahmanyan,_Santhanagopalakrishnam,_Carnatic_Songs.webm) |
 | Sundareshwaraya (Dikshitar) | Sanjay Subrahmanyan (trimmed) | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:Muthuswami_Dikshitar_Krithis,_Sanjay_Subrahmanyan,_Santhanagopalakrishnam,_Carnatic_Songs.webm) |
 | Gayatra Saman (Tat Savitur) | G.K. Seetharaman (trimmed) | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:%E0%A4%97%E0%A4%BE%E0%A4%AF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D(%E0%A4%A4%E0%A4%A4%E0%A5%8D_%E0%A4%B8%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%81%E0%A4%83)_Gayatram.ogg) |
 
