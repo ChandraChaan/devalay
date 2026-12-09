@@ -614,7 +614,7 @@ Square covers made by `backend/scripts/build_song_covers.py` from Devalay's deit
 
 ## Ringtones, wallpapers, WhatsApp status and meditation (`media-sections-v1` to `v4`)
 
-Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `premium_designs.py`, `synth_tones.py`, `studio_tones.py` and `status_motion.py`); the files are assets of the `media-sections-v1` to `media-sections-v4` GitHub releases and the catalogue is `app/assets/data/sections.json`. Wallpapers are cropped and composed for phone screens; tones are trimmed, loudness-normalised and faded; status videos combine the art and audio credited below. Devalay's own designs (including the Premium Studio wallpapers), studio tones, motion statuses and soundscapes are CC0; the studio mantra loops use CC0 chant recordings credited below. The deity portraits of the Premium wallpaper collection (`deity_portraits.py`) are generated for Devalay with Google's Gemini image model from Devalay's own descriptions of the traditional iconography, each checked by eye, and are released as CC0. The Cinematic wallpapers (`film_wallpapers.py`) are made the same way in the look of film key art: no film, poster or actor is copied or depicted. The classic paintings that stayed in the catalogue are cut to fill the screen by `fullscreen_paintings.py`. The status videos (`status_films.py`) animate the portraits with Google's Gemini video model and carry songs composed with Google Lyria on traditional words; both are CC0. The sung ringtones (`sung_tones.py`) are those songs cut as ringtones, without the films' bells.
+Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `premium_designs.py`, `synth_tones.py`, `studio_tones.py` and `status_motion.py`); the files are assets of the `media-sections-v1` to `media-sections-v4` GitHub releases and the catalogue is `app/assets/data/sections.json`. Wallpapers are cropped and composed for phone screens; tones are trimmed, loudness-normalised and faded; status videos combine the art and audio credited below. Devalay's own designs (including the Premium Studio wallpapers), studio tones, motion statuses and soundscapes are CC0; the studio mantra loops use CC0 chant recordings credited below. The deity portraits of the Premium wallpaper collection (`deity_portraits.py`) are generated for Devalay with Google's Gemini image model from Devalay's own descriptions of the traditional iconography, each checked by eye, and are released as CC0. The Cinematic wallpapers (`film_wallpapers.py`) are made the same way in the look of film key art: no film, poster or actor is copied or depicted. The classic paintings that stayed in the catalogue are cut to fill the screen by `fullscreen_paintings.py`. The status videos (`status_films.py`) animate the portraits with Google's Gemini video model and carry songs composed with Google Lyria on traditional words; both are CC0. The sung ringtones (`sung_tones.py`) are those songs cut as ringtones, without the films' bells. The other sung ringtones are songs composed with Google Lyria for Devalay, on traditional words or words by Devalay, and are CC0 too.
 
 ### Wallpapers
 
@@ -931,6 +931,13 @@ Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `p
 
 | Item | Author | Licence | Source |
 |---|---|---|---|
+| Edukondalavada Venkataramana (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jai Shri Shyam (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jai Jagannath (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Ganpati Bappa Morya (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jai Mata Di (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jaya Jaya Durgamma (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Om Sham Shanaishcharaya Namah (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Mangal Aarti (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Sita Ram Dhun (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Deepam Melody (Premium) | Devalay (AI-generated music) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
@@ -947,13 +954,10 @@ Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `p
 | Om Namo Venkatesaya (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Shubham Karoti Kalyanam (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Om Namo Bhagavate Vasudevaya (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Murali Manohar (Premium) | Devalay, with bansuri notes by sankalp (Freesound) | CC BY 4.0 | [source](https://freesound.org/people/sankalp/sounds/179693/) |
-| Santoor of the Hills (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Mangal Shehnai (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Veena for Saraswati (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Tirumala Flute and Bells (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Vrindavan Flute (Premium) | Devalay, with bansuri notes by sankalp (Freesound) | CC BY 4.0 | [source](https://freesound.org/people/sankalp/sounds/179693/) |
-| Ayodhya Shehnai (Premium) | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Vitthal Vitthal Jai Hari Vitthal | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Vel Vel Muruga | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sharade Maa Sharade | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Shri Ram Jai Ram | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Srinivasa Govinda (Govinda Namalu) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Subrahmanyam Subrahmanyam | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Sri Mahalakshmi Jaya Lakshmi | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
@@ -994,16 +998,11 @@ Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `p
 | Devi Suktam | VedadhayanaGosthi | CC BY 3.0 | [source](https://commons.wikimedia.org/wiki/File:04-DEVI_SUKTHAM-MANTRA_MANJUSHA.ogg) |
 | Om Chant | Devalay, with recordings by ApeironMedia, sankalp (Freesound) | CC0 | [source](https://freesound.org/people/ApeironMedia/sounds/445246/) |
 | Shankh and Ghanta | Devalay, with recordings by barryshamir, rsn267 (Freesound) | CC0 | [source](https://freesound.org/people/rsn267/sounds/746592/) |
-| Temple Hand Bells | Devalay, with recordings by LoopUdu, barryshamir, grololo (Freesound) | CC0 | [source](https://freesound.org/people/LoopUdu/sounds/271627/) |
-| Krishna Kirtan (Harmonium) | Devalay, with recordings by donyaquick (Freesound) | CC0 | [source](https://freesound.org/people/donyaquick/sounds/330410/) |
-| Devi Bhajan (Harmonium) | Devalay, with recordings by donyaquick (Freesound) | CC0 | [source](https://freesound.org/people/donyaquick/sounds/330410/) |
 | Double Ghanti | Devalay, with recordings by iluppai (Freesound) | CC0 | [source](https://freesound.org/people/iluppai/sounds/148849/) |
 | Shankh | Devalay, with recordings by rsn267 (Freesound) | CC0 | [source](https://freesound.org/people/rsn267/sounds/746592/) |
 | Harmonium Chime | Devalay, with recordings by donyaquick (Freesound) | CC0 | [source](https://freesound.org/people/donyaquick/sounds/330410/) |
 | Ghanta Strike | Devalay, with recordings by barryshamir (Freesound) | CC0 | [source](https://freesound.org/people/barryshamir/sounds/876449/) |
 | Hand Bell | Devalay, with recordings by LoopUdu (Freesound) | CC0 | [source](https://freesound.org/people/LoopUdu/sounds/271627/) |
-| Veer Hanuman Sitar | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
-| Bell Chimes | Devalay (studio synthesis) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Gayatri Mantra (loop) | Devalay, with the chant by Wilfredor | CC0 | [source](https://commons.wikimedia.org/wiki/File:Gayatri_mantra.ogg) |
 | Guru Stotram (loop) | Devalay, with the chant by Swami Atmananda | CC0 | [source](https://commons.wikimedia.org/wiki/File:Sanskrit_Chanting_Guru_Stotram.ogg) |
 | Ganpati Vandana (loop) | Devalay, with the chant by Shri hari om sharan ji | CC0 | [source](https://commons.wikimedia.org/wiki/File:Aarti_Puja,_Ganpati_Vandana.ogg) |
