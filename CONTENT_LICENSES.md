@@ -168,6 +168,8 @@ Since December 2026 each deity's picture in the app (home, Mandir shrine, song a
 
 The rashi pictures on the Rashifal screens (`app/assets/rashi/`, four sets of twelve, December 2026) are Devalay's own too: generated with Google's Gemini image model from Devalay's descriptions of the traditional figures (the ram, the bull, the pair, the crab, the lion, the maiden, the scales, the scorpion, the archer, the makara, the water bearer, the two fish), released as CC0.
 
+The pictures of the Take dishti screen (`app/assets/images/dishti/`, December 2026) are Devalay's own as well: the room and the portraits of Amma and Grandma were generated with Google's Gemini image model from Devalay's own descriptions by `backend/scripts/dishti_art.py`. The two women are invented; no photo or other artwork was given to the model. The picture icons of the tiles (`app/assets/glyphs/`) are made the same way by `backend/scripts/glyph_icons.py`, and two of them are drawn by `backend/scripts/draw_glyphs.py`. All are released as CC0.
+
 | Title | Licence | Credit | Source |
 |---|---|---|---|
 | Venkateswara Swamy | CC0 | Bhavna1359 | [Commons](https://commons.wikimedia.org/wiki/File:Tirupati_Balaji_from_delhi_2023.jpg) |
