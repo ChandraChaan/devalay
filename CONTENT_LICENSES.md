@@ -616,7 +616,7 @@ Square covers made by `backend/scripts/build_song_covers.py` from Devalay's deit
 
 ## Ringtones, wallpapers, WhatsApp status and meditation (`media-sections-v1` to `v4`)
 
-Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `premium_designs.py`, `synth_tones.py`, `studio_tones.py` and `status_motion.py`); the files are assets of the `media-sections-v1` to `media-sections-v4` GitHub releases and the catalogue is `app/assets/data/sections.json`. Wallpapers are cropped and composed for phone screens; tones are trimmed, loudness-normalised and faded; status videos combine the art and audio credited below. Devalay's own designs (including the Premium Studio wallpapers), studio tones, motion statuses and soundscapes are CC0; the studio mantra loops use CC0 chant recordings credited below. The deity portraits of the Premium wallpaper collection (`deity_portraits.py`) are generated for Devalay with Google's Gemini image model from Devalay's own descriptions of the traditional iconography, each checked by eye, and are released as CC0. The Cinematic wallpapers (`film_wallpapers.py`) are made the same way in the look of film key art: no film, poster or actor is copied or depicted. The classic paintings that stayed in the catalogue are cut to fill the screen by `fullscreen_paintings.py`. The status videos (`status_films.py`) animate the portraits with Google's Gemini video model and carry songs composed with Google Lyria on traditional words; both are CC0. The sung ringtones (`sung_tones.py`) are those songs cut as ringtones, without the films' bells. The other sung ringtones are songs composed with Google Lyria for Devalay, on traditional words or words by Devalay, and are CC0 too.
+Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `premium_designs.py`, `synth_tones.py`, `studio_tones.py` and `status_motion.py`); the files are assets of the `media-sections-v1` to `media-sections-v4` GitHub releases and the catalogue is `app/assets/data/sections.json`. Wallpapers are cropped and composed for phone screens; tones are trimmed, loudness-normalised and faded; status videos combine the art and audio credited below. Devalay's own designs (including the Premium Studio wallpapers), studio tones, motion statuses and soundscapes are CC0; the studio mantra loops use CC0 chant recordings credited below. The deity portraits of the Premium wallpaper collection (`deity_portraits.py`) are generated for Devalay with Google's Gemini image model from Devalay's own descriptions of the traditional iconography, each checked by eye, and are released as CC0. The Cinematic wallpapers (`film_wallpapers.py`) are made the same way in the look of film key art: no film, poster or actor is copied or depicted. The Night Gold wallpapers and the festival scenes (`home_wallpapers.py`, release `media-sections-v7`) are those portraits set on black, and 3D scenes drawn in code (`app/tool/wish_art`); both are CC0. The classic paintings that stayed in the catalogue are cut to fill the screen by `fullscreen_paintings.py`. The status videos (`status_films.py`) animate the portraits with Google's Gemini video model and carry songs composed with Google Lyria on traditional words; both are CC0. The sung ringtones (`sung_tones.py`) are those songs cut as ringtones, without the films' bells. The other sung ringtones are songs composed with Google Lyria for Devalay, on traditional words or words by Devalay, and are CC0 too.
 
 ### Wallpapers
 
@@ -677,6 +677,44 @@ Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `p
 | Kali Mata, Classic Painting (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Surya Bhagavan Darshan (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Shani Dev, Divine Light (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Venkateswara, Night Gold (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Krishna, Night Gold (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Maha Vishnu, Night Gold (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Radha Krishna, Night Gold (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Durga Devi, Night Gold (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Kali Mata, Night Gold (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Shani Dev, Night Gold (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Dattatreya, Night Gold (Premium) | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sankranti Kites | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Pongal at Sunrise | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Bhogi Bonfire | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Temple Towers at Sunrise | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Lamps on the River | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Dhanurmasam Dawn | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Shiva Linga by Moonlight | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| The Brass Lamp | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Lord Shiva, Night Gold | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Ganesha, Night Gold | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Maha Lakshmi, Night Gold | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Hanuman, Night Gold | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Rama, Night Gold | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Saraswati Devi, Night Gold | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Lord Murugan, Night Gold | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Surya Bhagavan, Night Gold | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Diwali Rangoli | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Lakshmi's Lotus | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Krishna's Flute and Butter | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Hanuman's Mace at Sunset | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Modaks for Ganesha | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Rama's Bow | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Ugadi Kalasham | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| The Gate of Vaikuntha | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Surya's Chariot Wheel | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Saraswati's Book | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Navratri Garbo | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Bathukamma | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Chhath at the Ghat | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Holi Colours | Devalay | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Lord Shiva, Classic Painting | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Sri Hanuman, Classic Painting | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Sri Krishna, Classic Painting | Devalay (AI-generated) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
@@ -1071,75 +1109,100 @@ Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `p
 | Subrahmanya Shashti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Subrahmanya Shashti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Subrahmanya Shashti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Subrahmanya Shashti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Vaikuntha Ekadashi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Vaikuntha Ekadashi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Vaikuntha Ekadashi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Vaikuntha Ekadashi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Gita Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Gita Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Gita Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Gita Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Datta Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Datta Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Datta Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Datta Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Vasant Panchami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Vasant Panchami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Vasant Panchami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Vasant Panchami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Happy Ugadi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Happy Ugadi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Happy Ugadi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Happy Ugadi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Sri Rama Navami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Sri Rama Navami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Sri Rama Navami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Sri Rama Navami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Hanuman Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Hanuman Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Hanuman Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Hanuman Jayanti (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Varalakshmi Vratam (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Varalakshmi Vratam (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Varalakshmi Vratam (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Varalakshmi Vratam (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Krishnashtami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Krishnashtami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Krishnashtami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Krishnashtami (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Vinayaka Chavithi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Vinayaka Chavithi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Vinayaka Chavithi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Vinayaka Chavithi (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Navaratri (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | VedadhayanaGosthi, CC BY 3.0 ([source](https://commons.wikimedia.org/wiki/File:04-DEVI_SUKTHAM-MANTRA_MANJUSHA.ogg)) |
 | Navaratri (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | VedadhayanaGosthi, CC BY 3.0 ([source](https://commons.wikimedia.org/wiki/File:04-DEVI_SUKTHAM-MANTRA_MANJUSHA.ogg)) |
 | Navaratri (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | VedadhayanaGosthi, CC BY 3.0 ([source](https://commons.wikimedia.org/wiki/File:04-DEVI_SUKTHAM-MANTRA_MANJUSHA.ogg)) |
 | Navaratri (Premium) | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | VedadhayanaGosthi, CC BY 3.0 ([source](https://commons.wikimedia.org/wiki/File:04-DEVI_SUKTHAM-MANTRA_MANJUSHA.ogg)) |
 | Monday: Om Namah Shivaya | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Monday: Om Namah Shivaya | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Monday: Om Namah Shivaya | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Monday: Om Namah Shivaya | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Tuesday: Jai Hanuman | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Tuesday: Jai Hanuman | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Tuesday: Jai Hanuman | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Tuesday: Jai Hanuman | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Wednesday: Shri Ganesha | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Wednesday: Shri Ganesha | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Wednesday: Shri Ganesha | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Wednesday: Shri Ganesha | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Thursday: Guru | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Thursday: Guru | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Thursday: Guru | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Thursday: Guru | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Friday: Maha Lakshmi | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Friday: Maha Lakshmi | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Friday: Maha Lakshmi | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Friday: Maha Lakshmi | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Saturday: Govinda | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Saturday: Govinda | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Saturday: Govinda | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Saturday: Govinda | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Sunday: Surya | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Sunday: Surya | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Sunday: Surya | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Sunday: Surya | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Happy Diwali | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Happy Diwali | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Happy Diwali | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Happy Diwali | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Makar Sankranti | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Makar Sankranti | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Makar Sankranti | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Makar Sankranti | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Maha Shivaratri | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Maha Shivaratri | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Maha Shivaratri | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Maha Shivaratri | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Karthika Deepam | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Karthika Deepam | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Karthika Deepam | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Karthika Deepam | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Good morning | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Good morning | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Good morning | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Good morning | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
+| Good night | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Good night | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Good night | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
 | Good night | Devalay (AI-generated), CC0 ([source](https://github.com/ChandraChaan/devalay)) | Devalay (AI-generated song, traditional words), CC0 ([source](https://github.com/ChandraChaan/devalay)) |
