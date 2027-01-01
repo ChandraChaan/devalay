@@ -616,7 +616,7 @@ Square covers made by `backend/scripts/build_song_covers.py` from Devalay's deit
 
 ## Ringtones, wallpapers, WhatsApp status and meditation (`media-sections-v1` to `v4`)
 
-Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `premium_designs.py`, `synth_tones.py`, `studio_tones.py` and `status_motion.py`); the files are assets of the `media-sections-v1` to `media-sections-v4` GitHub releases and the catalogue is `app/assets/data/sections.json`. Wallpapers are cropped and composed for phone screens; tones are trimmed, loudness-normalised and faded; status videos combine the art and audio credited below. Devalay's own designs (including the Premium Studio wallpapers), studio tones, motion statuses and soundscapes are CC0; the studio mantra loops use CC0 chant recordings credited below. The deity portraits of the Premium wallpaper collection (`deity_portraits.py`) are generated for Devalay with Google's Gemini image model from Devalay's own descriptions of the traditional iconography, each checked by eye, and are released as CC0. The Cinematic wallpapers (`film_wallpapers.py`) are made the same way in the look of film key art: no film, poster or actor is copied or depicted. The Night Gold wallpapers and the festival scenes (`home_wallpapers.py`, release `media-sections-v7`) are those portraits set on black, and 3D scenes drawn in code (`app/tool/wish_art`); both are CC0. The classic paintings that stayed in the catalogue are cut to fill the screen by `fullscreen_paintings.py`. The status videos (`status_films.py`) animate the portraits with Google's Gemini video model and carry songs composed with Google Lyria on traditional words; both are CC0. The sung ringtones (`sung_tones.py`) are those songs cut as ringtones, without the films' bells. The other sung ringtones are songs composed with Google Lyria for Devalay, on traditional words or words by Devalay, and are CC0 too.
+Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `premium_designs.py`, `synth_tones.py`, `studio_tones.py` and `status_motion.py`); the files are assets of the `media-sections-v1` to `media-sections-v4` GitHub releases and the catalogue is `app/assets/data/sections.json`. Wallpapers are cropped and composed for phone screens; tones are trimmed, loudness-normalised and faded; status videos combine the art and audio credited below. Devalay's own designs (including the Premium Studio wallpapers), studio tones, motion statuses and soundscapes are CC0; the studio mantra loops use CC0 chant recordings credited below. The deity portraits of the Premium wallpaper collection (`deity_portraits.py`) are generated for Devalay with Google's Gemini image model from Devalay's own descriptions of the traditional iconography, each checked by eye, and are released as CC0. The Cinematic wallpapers (`film_wallpapers.py`) are made the same way in the look of film key art: no film, poster or actor is copied or depicted. The Night Gold wallpapers and the festival scenes (`home_wallpapers.py`, release `media-sections-v7`) are those portraits set on black, and 3D scenes drawn in code (`app/tool/wish_art`); both are CC0. The classic paintings that stayed in the catalogue are cut to fill the screen by `fullscreen_paintings.py`. The status videos (`status_films.py`) animate the portraits with Google's Gemini video model and carry songs composed with Google Lyria on traditional words; both are CC0. The sung ringtones (`sung_tones.py`) are those songs cut as ringtones, without the films' bells. The other sung ringtones are songs composed with Google Lyria for Devalay, on traditional words or words by Devalay, and are CC0 too. The film-style ones of January 2027 (`film_tones.py`) are on the release `media-sections-v8`.
 
 ### Wallpapers
 
@@ -971,6 +971,12 @@ Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `p
 
 | Item | Author | Licence | Source |
 |---|---|---|---|
+| Edukondala Swami (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Krishna Alaap (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jaya Jaya Narasimha (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Radhe Govinda (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Mahalakshmi Ravamma (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Amma Alaap (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Edukondalavada Venkataramana (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Jai Shri Shyam (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Jai Jagannath (Premium) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
@@ -994,6 +1000,23 @@ Built by `backend/scripts/build_sections_media.py` (with `modern_designs.py`, `p
 | Om Namo Venkatesaya (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Shubham Karoti Kalyanam (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Om Namo Bhagavate Vasudevaya (Premium) | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Hara Hara Shambho | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Muddugare Yashoda | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jai Hanuman Gyan Gun Sagar | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jai Ganesha | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Amma Durgamma | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jagadambe Maa | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Shankar Bholenath | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Shivayya Naa Shivayya | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Jai Veeranjaneya | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Srinivasa Sri Venkatesa | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sri Raghurama | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Mere Ram | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Chinni Kannayya | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Vetri Vel Muruga | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Sankranti Sambarame | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Saranam Saranam Ayyappa | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
+| Shiva Theme (Choir) | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Vitthal Vitthal Jai Hari Vitthal | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Vel Vel Muruga | Devalay (AI-generated song, traditional words) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
 | Sharade Maa Sharade | Devalay (AI-generated song, words by Devalay) | CC0 | [source](https://github.com/ChandraChaan/devalay) |
